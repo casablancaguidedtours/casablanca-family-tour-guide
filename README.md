@@ -23,3 +23,18 @@ Tell us the ages of your children, your arrival or hotel details, and any flight
 For a Casablanca family private tour in 2027, visit [casablancaguidedtours.com](https://www.casablancaguidedtours.com/) or message on WhatsApp: **+212701664704**.
 
 Every family day is arranged individually and confirmed with a **written quote only** — no published prices, and no obligation until you accept the written quote for your dates, pickup point, and route.
+
+
+## More Casablanca guides
+
+**Book this tour:** [Casablanca private tours for families with Casablanca Guided Tours](https://www.casablancaguidedtours.com/tours)
+
+More guides from Casablanca Guided Tours:
+
+- [Casablanca layover tour guide](https://casablancaguidedtours.github.io/casablanca-layover-tour-guide/)
+- [Casablanca shore excursion guide](https://casablancaguidedtours.github.io/casablanca-shore-excursion-guide/)
+- [Casablanca shore excursion planner](https://casablancaguidedtours.github.io/casablanca-shore-excursion-planner/)
+- [Casablanca airport transfer guide](https://casablancaguidedtours.github.io/casablanca-airport-transfer-guide/)
+- [Hassan II Mosque guide](https://casablancaguidedtours.github.io/casablanca-hassan-ii-mosque-guide/)
+- [Casablanca private driver guide](https://casablancaguidedtours.github.io/casablanca-private-driver-guide/)
+- [Casablanca honeymoon tour guide](https://casablancaguidedtours.github.io/casablanca-honeymoon-tour-guide/)
